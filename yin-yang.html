@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Kepribadian Yin Yang Dijelaskan | Makna & Contoh</title>
+  <meta name="description" content="Pelajari bagaimana Yin dan Yang menggambarkan pola kepribadian, perhatian, gaya respons, dan pertumbuhan. Lihat bagaimana mereka membentuk 10 tipe Lima Elemen." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root { --wood:#4a7c59; --fire:#c0392b; --earth:#c89b3c; --metal:#7f8c8d; --water:#1a5276; --bg:#faf8f3; --ink:#1c1c1c; --muted:#6b6b6b; --card:#ffffff; --border:#e8e0d0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--ink); }
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(250,248,243,0.95); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); padding: 0 2rem; display: flex; align-items: center; justify-content: space-between; height: 60px; }
+    .nav-logo { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--ink); text-decoration: none; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.9rem; }
+    .nav-cta { background: var(--ink); color: #fff; padding: 0.5rem 1.2rem; border-radius: 2px; text-decoration: none; font-size: 0.85rem; }
+
+    .page-hero { padding: 120px 2rem 4rem; max-width: 800px; margin: 0 auto; }
+    .label { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin-bottom: 1rem; }
+    .page-hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 900; margin-bottom: 1.5rem; }
+    .page-hero p { color: var(--muted); font-size: 1.05rem; line-height: 1.8; }
+
+    .content { max-width: 1100px; margin: 0 auto; padding: 2rem 2rem 6rem; }
+
+    .principle-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; margin: 2rem 0 4rem; }
+    .principle-card { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 1.5rem; }
+    .principle-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; margin-bottom: 0.5rem; }
+    .principle-card p { font-size: 0.85rem; color: var(--muted); }
+
+    .energies-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin: 2rem 0 4rem; }
+    .energy-card { border-radius: 4px; padding: 2.5rem; }
+    .energy-card.yang { background: var(--ink); color: #fff; }
+    .energy-card.yin { background: var(--card); border: 1px solid var(--border); }
+    .energy-label { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; font-weight: 700; margin-bottom: 0.5rem; }
+    .energy-card.yang .energy-label { color: var(--earth); }
+    .energy-card.yin .energy-label { color: var(--water); }
+    .energy-card h2 { font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 0.5rem; }
+    .energy-card.yang h2 { color: #fff; }
+    .energy-card .energy-sub { font-size: 0.9rem; margin-bottom: 1.5rem; }
+    .energy-card.yang .energy-sub { opacity: 0.6; }
+    .energy-card.yin .energy-sub { color: var(--muted); }
+    .strength-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1.5rem; }
+    .strength-list li { font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; }
+    .energy-card.yang .strength-list li { opacity: 0.8; }
+    .energy-card.yin .strength-list li { color: var(--muted); }
+    .strength-list li::before { content: '·'; font-size: 1.2rem; flex-shrink: 0; }
+    .energy-card.yang .strength-list li::before { color: var(--earth); }
+    .energy-card.yin .strength-list li::before { color: var(--water); }
+    .growth-note { font-size: 0.82rem; font-style: italic; }
+    .energy-card.yang .growth-note { opacity: 0.5; }
+    .energy-card.yin .growth-note { color: var(--muted); }
+    .type-links { margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .type-link { font-size: 0.75rem; padding: 0.3rem 0.7rem; border-radius: 2px; text-decoration: none; }
+    .energy-card.yang .type-link { background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.7); }
+    .energy-card.yang .type-link:hover { background: rgba(255,255,255,0.2); }
+    .energy-card.yin .type-link { background: var(--bg); color: var(--muted); border: 1px solid var(--border); }
+    .energy-card.yin .type-link:hover { color: var(--ink); }
+
+    .shapes-section { margin-bottom: 4rem; }
+    .shapes-section h2 { font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 0.5rem; }
+    .shapes-section > p { color: var(--muted); margin-bottom: 2rem; }
+    .shapes-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; }
+    .shape-card { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 1.2rem; }
+    .shape-el { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1rem; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border); }
+    .shape-row { margin-bottom: 0.8rem; }
+    .shape-row .sh-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 0.3rem; }
+    .shape-row p { font-size: 0.8rem; }
+    .shape-row a { font-size: 0.75rem; color: var(--wood); text-decoration: none; }
+
+    .use-section { background: #f2efe8; border-radius: 4px; padding: 3rem; margin-bottom: 4rem; }
+    .use-section h2 { font-family: 'Playfair Display', serif; font-size: 1.6rem; margin-bottom: 2rem; }
+    .use-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1rem; }
+    .use-card { background: #fff; border-radius: 4px; padding: 1.2rem; border: 1px solid var(--border); }
+    .use-card h3 { font-size: 0.9rem; font-weight: 600; margin-bottom: 0.5rem; }
+    .use-card p { font-size: 0.82rem; color: var(--muted); }
+
+    .faq { max-width: 700px; margin: 0 auto 4rem; }
+    .faq h2 { font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 2rem; }
+    .faq-item { border-bottom: 1px solid var(--border); padding: 1.5rem 0; }
+    .faq-q { font-weight: 600; margin-bottom: 0.8rem; }
+    .faq-a { font-size: 0.9rem; color: var(--muted); }
+
+    .cta-banner { background: var(--water); color: #fff; padding: 5rem 2rem; text-align: center; }
+    .cta-banner h2 { font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 1rem; }
+    .cta-banner p { opacity: 0.8; margin-bottom: 2rem; }
+    .btn-light { display: inline-block; background: #fff; color: var(--water); padding: 1rem 2.5rem; border-radius: 2px; text-decoration: none; font-weight: 600; }
+    footer { background: var(--ink); color: rgba(255,255,255,0.5); padding: 3rem 2rem; text-align: center; font-size: 0.85rem; }
+    footer a { color: rgba(255,255,255,0.5); text-decoration: none; margin: 0 1rem; }
+    @media(max-width:768px) { .energies-grid, .shapes-grid { grid-template-columns: 1fr; } .nav-links { display: none; } }
+  </style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">Lima Elemen</a>
+  <ul class="nav-links">
+    <li><a href="arketipe.html">Arketipe</a></li>
+    <li><a href="lima-elemen.html">Elemen</a></li>
+    <li><a href="yin-yang.html">Yin-Yang</a></li>
+  </ul>
+  <a href="tes.html" class="nav-cta">Mulai Tes</a>
+</nav>
+
+<div class="page-hero">
+  <div class="label">Panduan Yin-Yang</div>
+  <h1>Kepribadian Yin Yang Dijelaskan</h1>
+  <p>Yin dan Yang menggambarkan dua arah energi yang saling melengkapi: inisiatif keluar dan responsivitas ke dalam. Bersama-sama, mereka membentuk cara kamu memperhatikan, memutuskan, berhubungan, dan tumbuh.</p>
+</div>
+
+<div class="content">
+
+  <div class="label">Cara Praktis Membaca Yin dan Yang</div>
+  <div class="principle-grid">
+    <div class="principle-card"><h3>Pola, bukan label</h3><p>Dua arah energi, bukan baik atau buruk, dan bukan tetap atau kaku.</p></div>
+    <div class="principle-card"><h3>Arah perhatian</h3><p>Ke mana energimu secara alami mengalir dan apa yang menarik fokusmu.</p></div>
+    <div class="principle-card"><h3>Gaya respons</h3><p>Cara kamu lebih suka bertindak, memutuskan, dan berhubungan dengan orang lain.</p></div>
+    <div class="principle-card"><h3>Ritme energi</h3><p>Kecepatan alami, gaya pengisian ulang, dan pola stresmu.</p></div>
+    <div class="principle-card"><h3>Pertumbuhan melalui keseimbangan</h3><p>Pertumbuhan yang bertahan datang dari menghormati kedua sisi dan tetap fleksibel.</p></div>
+  </div>
+
+  <div class="label">Dua Energi dalam Kepribadian</div>
+  <div class="energies-grid">
+    <div class="energy-card yang">
+      <div class="energy-label">Yang</div>
+      <h2>Inisiatif Keluar</h2>
+      <div class="energy-sub">Bergerak keluar. Memulai, memimpin, bertindak, dan membuat energi terlihat.</div>
+      <ul class="strength-list">
+        <li>Proaktif</li>
+        <li>Tegas</li>
+        <li>Ekspresif</li>
+        <li>Berorientasi tindakan</li>
+      </ul>
+      <div class="growth-note">Kembangkan kesabaran, mendengarkan, dan ruang untuk merefleksikan sebelum bergerak.</div>
+      <div class="type-links">
+        <a href="arketipe.html#wood-types" class="type-link">Yang Kayu</a>
+        <a href="arketipe.html#fire-types" class="type-link">Yang Api</a>
+        <a href="arketipe.html#earth-types" class="type-link">Yang Tanah</a>
+        <a href="arketipe.html#metal-types" class="type-link">Yang Logam</a>
+        <a href="arketipe.html#water-types" class="type-link">Yang Air</a>
+      </div>
+    </div>
+    <div class="energy-card yin">
+      <div class="energy-label">Yin</div>
+      <h2>Responsivitas Ke Dalam</h2>
+      <div class="energy-sub">Berpaling ke dalam. Mengamati, merasakan, menerima, dan merespons dengan penuh perhatian.</div>
+      <ul class="strength-list">
+        <li>Penuh perhatian</li>
+        <li>Bijaksana</li>
+        <li>Intuitif</li>
+        <li>Sangat reseptif</li>
+      </ul>
+      <div class="growth-note">Bangun kepercayaan diri dalam berekspresi dan biarkan suaramu terlihat.</div>
+      <div class="type-links">
+        <a href="arketipe.html#wood-types" class="type-link">Yin Kayu</a>
+        <a href="arketipe.html#fire-types" class="type-link">Yin Api</a>
+        <a href="arketipe.html#earth-types" class="type-link">Yin Tanah</a>
+        <a href="arketipe.html#metal-types" class="type-link">Yin Logam</a>
+        <a href="arketipe.html#water-types" class="type-link">Yin Air</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="shapes-section">
+    <div class="label">Bagaimana Yin dan Yang Membentuk 10 Tipe</div>
+    <h2>Elemen yang Sama, Dua Ekspresi Berbeda</h2>
+    <p>Elemen yang sama dapat mengekspresikan sebagai inisiatif keluar atau responsivitas ke dalam. Lapisan kedua itulah yang mengubah lima elemen menjadi 10 tipe kepribadian.</p>
+    <div class="shapes-grid">
+      <div class="shape-card">
+        <div class="shape-el" style="color:#4a7c59">Kayu</div>
+        <div class="shape-row"><div class="sh-label">Ekspresi Yang</div><p>Memulai perubahan, memimpin pertumbuhan, dan mengubah ide menjadi tindakan.</p><a href="arketipe.html#wood-types">Yang Kayu →</a></div>
+        <div class="shape-row" style="margin-top:1rem"><div class="sh-label">Ekspresi Yin</div><p>Memelihara pertumbuhan dengan tenang dan tetap adaptif melalui perubahan.</p><a href="arketipe.html#wood-types">Yin Kayu →</a></div>
+      </div>
+      <div class="shape-card">
+        <div class="shape-el" style="color:#c0392b">Api</div>
+        <div class="shape-row"><div class="sh-label">Ekspresi Yang</div><p>Memancarkan energi, menginspirasi orang lain, dan menggerakkan segala sesuatu ke depan.</p><a href="arketipe.html#fire-types">Yang Api →</a></div>
+        <div class="shape-row" style="margin-top:1rem"><div class="sh-label">Ekspresi Yin</div><p>Menyimpan kehangatan batin dan memahami perasaan secara mendalam.</p><a href="arketipe.html#fire-types">Yin Api →</a></div>
+      </div>
+      <div class="shape-card">
+        <div class="shape-el" style="color:#c89b3c">Tanah</div>
+        <div class="shape-row"><div class="sh-label">Ekspresi Yang</div><p>Mengorganisir dukungan, menciptakan stabilitas, dan melindungi yang penting.</p><a href="arketipe.html#earth-types">Yang Tanah →</a></div>
+        <div class="shape-row" style="margin-top:1rem"><div class="sh-label">Ekspresi Yin</div><p>Menyerap, mengasuh, dan menciptakan keamanan emosional.</p><a href="arketipe.html#earth-types">Yin Tanah →</a></div>
+      </div>
+      <div class="shape-card">
+        <div class="shape-el" style="color:#7f8c8d">Logam</div>
+        <div class="shape-row"><div class="sh-label">Ekspresi Yang</div><p>Menetapkan standar, membuat keputusan yang jelas, dan menyempurnakan sistem.</p><a href="arketipe.html#metal-types">Yang Logam →</a></div>
+        <div class="shape-row" style="margin-top:1rem"><div class="sh-label">Ekspresi Yin</div><p>Menghargai kedalaman, makna, dan kejernihan batin.</p><a href="arketipe.html#metal-types">Yin Logam →</a></div>
+      </div>
+      <div class="shape-card">
+        <div class="shape-el" style="color:#1a5276">Air</div>
+        <div class="shape-row"><div class="sh-label">Ekspresi Yang</div><p>Mengalir keluar, beradaptasi dengan cepat, dan menjelajahi kemungkinan.</p><a href="arketipe.html#water-types">Yang Air →</a></div>
+        <div class="shape-row" style="margin-top:1rem"><div class="sh-label">Ekspresi Yin</div><p>Bergerak ke dalam, merefleksikan secara mendalam, dan memperhatikan apa yang orang lain lewatkan.</p><a href="arketipe.html#water-types">Yin Air →</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="use-section">
+    <div class="label">Cara Menggunakan Ini</div>
+    <h2>Tujuannya adalah memperluas jangkauanmu, bukan memutuskan apakah kamu hanya satu hal</h2>
+    <div class="use-grid">
+      <div class="use-card"><h3>Spektrum, bukan kotak</h3><p>Kamu menunjukkan kedua sisi. Perhatikan mana yang lebih kamu andalkan.</p></div>
+      <div class="use-card"><h3>Situasional & fleksibel</h3><p>Ekspresi dapat berubah berdasarkan konteks, peran, dan tahap kehidupan.</p></div>
+      <div class="use-card"><h3>Keduanya dibutuhkan</h3><p>Keseimbangan mendukung pilihan dan hubungan yang lebih baik.</p></div>
+      <div class="use-card"><h3>Pertumbuhan, bukan kesempurnaan</h3><p>Bidik kesadaran, bukan ideal tetap atau keseimbangan sempurna.</p></div>
+      <div class="use-card"><h3>Praktis & dapat ditindaklanjuti</h3><p>Gunakan dalam pilihan sehari-hari, kebiasaan, dan komunikasi.</p></div>
+    </div>
+  </div>
+
+  <div class="faq">
+    <div class="label">Pertanyaan Umum</div>
+    <h2>FAQ</h2>
+    <div class="faq-item"><div class="faq-q">Bisakah saya menjadi Yin dan Yang sekaligus?</div><div class="faq-a">Ya. Semua orang bisa mengekspresikan keduanya. Hasilmu menunjukkan gaya yang cenderung lebih alami, terutama di bawah tekanan atau saat membuat keputusan.</div></div>
+    <div class="faq-item"><div class="faq-q">Bisakah energi saya berubah seiring waktu?</div><div class="faq-a">Pola yang familiar mungkin tetap dapat dikenali, tetapi ekspresimu dapat berubah seiring peran, hubungan, musim, dan pengalaman hidup.</div></div>
+    <div class="faq-item"><div class="faq-q">Apakah Yin lebih baik dari Yang?</div><div class="faq-a">Tidak. Tidak ada yang lebih baik. Yang membantu orang memulai dan mengekspresikan; Yin membantu orang mendengarkan, mengintegrasikan, dan merespons. Keduanya bisa sehat atau berlebihan.</div></div>
+    <div class="faq-item"><div class="faq-q">Bagaimana ini berhubungan dengan Lima Elemen?</div><div class="faq-a">Setiap elemen dapat mengekspresikan melalui pola Yang atau Yin. Itulah bagaimana kerangka ini menjadi 10 tipe kepribadian.</div></div>
+    <div class="faq-item"><div class="faq-q">Apakah deskripsi ini berlaku untuk semua orang?</div><div class="faq-a">Ini adalah panduan refleksi, bukan label tetap. Gunakan apa yang membantumu memahami pola dan tinggalkan apa yang tidak cocok.</div></div>
+  </div>
+
+</div>
+
+<section class="cta-banner">
+  <h2>Siap Menemukan Pola Alami Kamu?</h2>
+  <p>Ikuti tes kepribadian Lima Elemen gratis dengan 20 pertanyaan dan gunakan hasilmu sebagai titik refleksi, bukan label tetap.</p>
+  <a href="tes.html" class="btn-light">Ikuti Tes Gratis</a>
+</section>
+
+<footer>
+  <a href="index.html">Lima Elemen</a>
+  <a href="arketipe.html">Arketipe</a>
+  <a href="lima-elemen.html">Elemen</a>
+  <a href="tes.html">Ikuti Tes</a>
+  <br/><br/>
+  © 2026 Lima Elemen Kepribadian. Hak cipta dilindungi.
+</footer>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Lima Elemen Kepribadian Dijelaskan | Kayu hingga Air</title>
+  <meta name="description" content="Pelajari bagaimana Kayu, Api, Tanah, Logam, dan Air menggambarkan pola kepribadian, kekuatan, area pertumbuhan, dan keseimbangan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root { --wood:#4a7c59; --fire:#c0392b; --earth:#c89b3c; --metal:#7f8c8d; --water:#1a5276; --bg:#faf8f3; --ink:#1c1c1c; --muted:#6b6b6b; --card:#ffffff; --border:#e8e0d0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--ink); }
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(250,248,243,0.95); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); padding: 0 2rem; display: flex; align-items: center; justify-content: space-between; height: 60px; }
+    .nav-logo { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--ink); text-decoration: none; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.9rem; }
+    .nav-cta { background: var(--ink); color: #fff; padding: 0.5rem 1.2rem; border-radius: 2px; text-decoration: none; font-size: 0.85rem; }
+
+    .page-hero { padding: 120px 2rem 4rem; max-width: 800px; margin: 0 auto; }
+    .label { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin-bottom: 1rem; }
+    .page-hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 900; margin-bottom: 1.5rem; }
+    .page-hero p { color: var(--muted); font-size: 1.05rem; line-height: 1.8; }
+
+    .content { max-width: 1100px; margin: 0 auto; padding: 2rem 2rem 6rem; }
+
+    .principle-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; margin: 2rem 0 4rem; }
+    .principle-card { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 1.5rem; }
+    .principle-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; margin-bottom: 0.5rem; }
+    .principle-card p { font-size: 0.85rem; color: var(--muted); }
+
+    .elements-table { width: 100%; border-collapse: collapse; margin: 2rem 0 4rem; }
+    .elements-table th { text-align: left; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); padding: 0.8rem 1rem; border-bottom: 2px solid var(--border); }
+    .elements-table td { padding: 1.2rem 1rem; border-bottom: 1px solid var(--border); font-size: 0.9rem; vertical-align: top; }
+    .elements-table tr:hover td { background: #f9f7f2; }
+    .el-name { font-family: 'Playfair Display', serif; font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
+    .el-pill { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+    .tag-list { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .tag { font-size: 0.72rem; border: 1px solid var(--border); border-radius: 2px; padding: 0.2rem 0.5rem; color: var(--muted); }
+    .type-links a { display: block; font-size: 0.8rem; color: var(--wood); text-decoration: none; margin-bottom: 0.2rem; }
+    .type-links a:hover { text-decoration: underline; }
+
+    .cycle-section { background: var(--ink); color: #fff; border-radius: 4px; padding: 3rem; margin-bottom: 4rem; }
+    .cycle-section h2 { font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 0.5rem; }
+    .cycle-section > p { opacity: 0.6; margin-bottom: 2rem; }
+    .cycle-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .cycle-col h3 { font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.5; margin-bottom: 1rem; }
+    .cycle-flow { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--earth); margin-bottom: 1.5rem; }
+    .cycle-items { display: flex; flex-direction: column; gap: 0.8rem; }
+    .cycle-item { font-size: 0.85rem; opacity: 0.7; }
+    .cycle-item strong { color: #fff; opacity: 1; }
+
+    .use-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; margin: 2rem 0 4rem; }
+    .use-card { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 1.5rem; }
+    .use-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; margin-bottom: 0.5rem; }
+    .use-card p { font-size: 0.85rem; color: var(--muted); }
+
+    .faq { max-width: 700px; margin: 0 auto 4rem; }
+    .faq h2 { font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 2rem; }
+    .faq-item { border-bottom: 1px solid var(--border); padding: 1.5rem 0; }
+    .faq-q { font-weight: 600; margin-bottom: 0.8rem; }
+    .faq-a { font-size: 0.9rem; color: var(--muted); }
+
+    .cta-banner { background: var(--wood); color: #fff; padding: 5rem 2rem; text-align: center; }
+    .cta-banner h2 { font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 1rem; }
+    .cta-banner p { opacity: 0.85; margin-bottom: 2rem; }
+    .btn-light { display: inline-block; background: #fff; color: var(--wood); padding: 1rem 2.5rem; border-radius: 2px; text-decoration: none; font-weight: 600; }
+    footer { background: var(--ink); color: rgba(255,255,255,0.5); padding: 3rem 2rem; text-align: center; font-size: 0.85rem; }
+    footer a { color: rgba(255,255,255,0.5); text-decoration: none; margin: 0 1rem; }
+    @media(max-width:640px) { .cycle-grid { grid-template-columns: 1fr; } .nav-links { display: none; } }
+  </style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">Lima Elemen</a>
+  <ul class="nav-links">
+    <li><a href="arketipe.html">Arketipe</a></li>
+    <li><a href="lima-elemen.html">Elemen</a></li>
+    <li><a href="yin-yang.html">Yin-Yang</a></li>
+  </ul>
+  <a href="tes.html" class="nav-cta">Mulai Tes</a>
+</nav>
+
+<div class="page-hero">
+  <div class="label">Panduan Elemen</div>
+  <h1>Lima Elemen Kepribadian Dijelaskan</h1>
+  <p>Panduan praktis yang jelas tentang Kayu, Api, Tanah, Logam, dan Air sebagai lima mode perhatian alami yang membentuk cara kamu berpikir, berhubungan, memutuskan, dan tumbuh.</p>
+</div>
+
+<div class="content">
+
+  <div class="label">Cara Praktis Membaca Elemen</div>
+  <div class="principle-grid">
+    <div class="principle-card"><h3>Pola, bukan label</h3><p>Kamu lebih dari satu elemen. Kerangka ini membantu menamai kecenderungan tanpa menjadikannya identitas tetap.</p></div>
+    <div class="principle-card"><h3>Dinamis, bukan tetap</h3><p>Keseimbanganmu bisa berubah seiring musim, peran, hubungan, dan pengalaman hidup.</p></div>
+    <div class="principle-card"><h3>Berorientasi pertumbuhan</h3><p>Gunakan elemenmu untuk memahami kekuatan, titik buta, dan langkah kecil berikutnya menuju keseimbangan.</p></div>
+    <div class="principle-card"><h3>Pandangan menyeluruh</h3><p>Model ini melihat pikiran, emosi, perilaku, dan cara kamu berhubungan dengan orang lain.</p></div>
+    <div class="principle-card"><h3>Untuk kehidupan sehari-hari</h3><p>Terapkan dalam pekerjaan, hubungan, keputusan, dan pengembangan diri tanpa memperlakukannya sebagai ramalan.</p></div>
+  </div>
+
+  <div class="label">Lima Elemen dalam Kepribadian</div>
+  <h2 style="font-family:'Playfair Display',serif;font-size:1.8rem;margin-bottom:1rem">Setiap Elemen, Satu Cara Unik Menghadapi Hidup</h2>
+  <p style="color:var(--muted);margin-bottom:1.5rem">Setiap elemen menamai cara yang berbeda dalam menghadapi kehidupan: tumbuh, terhubung, menstabilkan, menyempurnakan, atau merefleksikan.</p>
+
+  <table class="elements-table">
+    <thead>
+      <tr>
+        <th>Elemen & Mode</th>
+        <th>Yang Diwakilinya</th>
+        <th>Kekuatan</th>
+        <th>Fokus Pertumbuhan</th>
+        <th>Jelajahi Tipe</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><div class="el-name"><div class="el-pill" style="background:#4a7c59"></div>Kayu</div><small style="color:var(--muted)">Pertumbuhan & arah</small></td>
+        <td style="color:var(--muted);font-size:0.85rem">Kayu menggambarkan bagian kepribadian yang meraih ke depan, membuat rencana, dan mencari jalur berikutnya yang mungkin.</td>
+        <td><div class="tag-list"><span class="tag">Visi</span><span class="tag">Momentum</span><span class="tag">Adaptabilitas</span></div></td>
+        <td><div class="tag-list"><span class="tag">Kesabaran</span><span class="tag">Kecepatan berkelanjutan</span></div></td>
+        <td class="type-links"><a href="arketipe.html#wood-types">Yang Kayu</a><a href="arketipe.html#wood-types">Yin Kayu</a></td>
+      </tr>
+      <tr>
+        <td><div class="el-name"><div class="el-pill" style="background:#c0392b"></div>Api</div><small style="color:var(--muted)">Ekspresi & koneksi</small></td>
+        <td style="color:var(--muted);font-size:0.85rem">Api menggambarkan bagian kepribadian yang menciptakan kehangatan, visibilitas, antusiasme, dan energi emosional bersama.</td>
+        <td><div class="tag-list"><span class="tag">Kehangatan</span><span class="tag">Kehadiran</span><span class="tag">Inspirasi</span></div></td>
+        <td><div class="tag-list"><span class="tag">Istirahat</span><span class="tag">Kebijaksanaan</span></div></td>
+        <td class="type-links"><a href="arketipe.html#fire-types">Yang Api</a><a href="arketipe.html#fire-types">Yin Api</a></td>
+      </tr>
+      <tr>
+        <td><div class="el-name"><div class="el-pill" style="background:#c89b3c"></div>Tanah</div><small style="color:var(--muted)">Stabilitas & kepedulian</small></td>
+        <td style="color:var(--muted);font-size:0.85rem">Tanah menggambarkan bagian kepribadian yang menstabilkan, mendukung, mengumpulkan orang, dan mengubah kebutuhan abstrak menjadi kepedulian praktis.</td>
+        <td><div class="tag-list"><span class="tag">Keandalan</span><span class="tag">Kepedulian</span><span class="tag">Dukungan praktis</span></div></td>
+        <td><div class="tag-list"><span class="tag">Batasan</span><span class="tag">Memprioritaskan diri</span></div></td>
+        <td class="type-links"><a href="arketipe.html#earth-types">Yang Tanah</a><a href="arketipe.html#earth-types">Yin Tanah</a></td>
+      </tr>
+      <tr>
+        <td><div class="el-name"><div class="el-pill" style="background:#7f8c8d"></div>Logam</div><small style="color:var(--muted)">Kejernihan & penyempurnaan</small></td>
+        <td style="color:var(--muted);font-size:0.85rem">Logam menggambarkan bagian kepribadian yang mengedit, mengklarifikasi, melindungi standar, dan memperhatikan apa yang esensial.</td>
+        <td><div class="tag-list"><span class="tag">Kejernihan</span><span class="tag">Integritas</span><span class="tag">Kebijaksanaan</span></div></td>
+        <td><div class="tag-list"><span class="tag">Fleksibilitas</span><span class="tag">Kehangatan</span></div></td>
+        <td class="type-links"><a href="arketipe.html#metal-types">Yang Logam</a><a href="arketipe.html#metal-types">Yin Logam</a></td>
+      </tr>
+      <tr>
+        <td><div class="el-name"><div class="el-pill" style="background:#1a5276"></div>Air</div><small style="color:var(--muted)">Kedalaman & refleksi</small></td>
+        <td style="color:var(--muted);font-size:0.85rem">Air menggambarkan bagian kepribadian yang mengamati di balik permukaan, menghemat energi, dan beradaptasi dengan kondisi yang berubah.</td>
+        <td><div class="tag-list"><span class="tag">Wawasan</span><span class="tag">Adaptabilitas</span><span class="tag">Kedalaman</span></div></td>
+        <td><div class="tag-list"><span class="tag">Tindakan nyata</span><span class="tag">Koneksi</span></div></td>
+        <td class="type-links"><a href="arketipe.html#water-types">Yang Air</a><a href="arketipe.html#water-types">Yin Air</a></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="cycle-section">
+    <h2>Bagaimana Elemen Bekerja Bersama</h2>
+    <p>Kerangka ini bersifat dinamis. Elemen-elemen dapat saling mendukung, mengatur satu sama lain, dan menunjukkan di mana seseorang mungkin membutuhkan lebih banyak keseimbangan.</p>
+    <div class="cycle-grid">
+      <div class="cycle-col">
+        <h3>Siklus Mendukung</h3>
+        <div class="cycle-flow">Kayu → Api → Tanah → Logam → Air</div>
+        <div class="cycle-items">
+          <div class="cycle-item"><strong>Kayu mendukung Api</strong> — Visi menemukan ekspresi.</div>
+          <div class="cycle-item"><strong>Api mendukung Tanah</strong> — Energi menjadi kepedulian.</div>
+          <div class="cycle-item"><strong>Tanah mendukung Logam</strong> — Dukungan menjadi struktur.</div>
+          <div class="cycle-item"><strong>Logam mendukung Air</strong> — Kejernihan memperdalam wawasan.</div>
+          <div class="cycle-item"><strong>Air mendukung Kayu</strong> — Refleksi memperbarui pertumbuhan.</div>
+        </div>
+      </div>
+      <div class="cycle-col">
+        <h3>Siklus Mengatur</h3>
+        <div class="cycle-flow">Keseimbangan, bukan kendali</div>
+        <div class="cycle-items">
+          <div class="cycle-item"><strong>Kayu menstabilkan Tanah</strong> — Arah dapat menjaga kepedulian agar tidak berlebihan.</div>
+          <div class="cycle-item"><strong>Tanah menampung Air</strong> — Stabilitas dapat menjaga refleksi agar tidak terlalu dalam ke dalam diri.</div>
+          <div class="cycle-item"><strong>Air mendinginkan Api</strong> — Kedalaman dapat membantu antusiasme menjadi lebih terukur.</div>
+          <div class="cycle-item"><strong>Api melembutkan Logam</strong> — Ekspresi dapat melunakkan standar yang terlalu kaku.</div>
+          <div class="cycle-item"><strong>Logam membentuk Kayu</strong> — Struktur dapat membantu pertumbuhan menjadi terfokus.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="label">Cara Menggunakan Kerangka Ini</div>
+  <div class="use-grid">
+    <div class="use-card"><h3>Kesadaran Diri</h3><p>Perhatikan apa yang secara alami kamu lindungi, kejar, hindari, atau berlebihan saat hidup menjadi sibuk.</p></div>
+    <div class="use-card"><h3>Hubungan</h3><p>Kenali mengapa beberapa orang memberi kamu energi sementara yang lain menantang kecepatan atau cara kamu peduli.</p></div>
+    <div class="use-card"><h3>Keputusan</h3><p>Pahami apakah kamu cenderung memimpin dengan visi, momentum, dukungan, standar, atau analisis mendalam.</p></div>
+    <div class="use-card"><h3>Pertumbuhan & Kebiasaan</h3><p>Bangun praktik yang mendukung kekuatan alami dan melembutkan tempat di mana kamu sering terjebak.</p></div>
+    <div class="use-card"><h3>Tim & Kepemimpinan</h3><p>Ciptakan tim yang seimbang dengan memperhatikan di mana kekuatan yang berbeda saling melengkapi.</p></div>
+  </div>
+
+  <div class="faq">
+    <div class="label">Pertanyaan Umum</div>
+    <h2>FAQ</h2>
+    <div class="faq-item"><div class="faq-q">Apakah tipe kepribadian Lima Elemen sama dengan astrologi?</div><div class="faq-a">Tidak. Situs ini menggunakan Lima Elemen sebagai kerangka refleksi diri dan pendidikan. Ini tidak membuat prediksi, mendiagnosis orang, atau mengklaim bahwa kepribadian ditentukan oleh data kelahiran.</div></div>
+    <div class="faq-item"><div class="faq-q">Bisakah elemen dominan saya berubah seiring waktu?</div><div class="faq-a">Kecenderungan inti mungkin terasa familiar untuk waktu yang lama, tetapi orang dapat tumbuh, beradaptasi, dan mengekspresikan elemen yang berbeda dalam konteks yang berbeda.</div></div>
+    <div class="faq-item"><div class="faq-q">Bagaimana Lima Elemen menjadi 10 tipe kepribadian?</div><div class="faq-a">Masing-masing dari lima elemen dapat mengekspresikan melalui pola Yang atau pola Yin. Yang cenderung lebih ke luar dan berinisiatif, sementara Yin cenderung lebih ke dalam dan responsif.</div></div>
+    <div class="faq-item"><div class="faq-q">Apa cara terbaik untuk menemukan elemen saya?</div><div class="faq-a">Titik awal paling sederhana adalah mengikuti tes kepribadian Lima Elemen gratis, lalu baca penjelasan elemen dan Yin-Yang untuk melihat apa yang terasa akurat dan berguna.</div></div>
+  </div>
+
+</div>
+
+<section class="cta-banner">
+  <h2>Ingin Menemukan Elemen Awalmu?</h2>
+  <p>Ikuti tes kepribadian Lima Elemen gratis dengan 20 pertanyaan dan gunakan hasilmu sebagai titik refleksi, bukan label tetap.</p>
+  <a href="tes.html" class="btn-light">Ikuti Tes Gratis</a>
+</section>
+
+<footer>
+  <a href="index.html">Lima Elemen</a>
+  <a href="arketipe.html">Arketipe</a>
+  <a href="yin-yang.html">Yin-Yang</a>
+  <a href="tes.html">Ikuti Tes</a>
+  <br/><br/>
+  © 2026 Lima Elemen Kepribadian. Hak cipta dilindungi.
+</footer>
+</body>
+</html>

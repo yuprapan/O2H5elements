@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>10 Tipe Kepribadian Lima Elemen: Semua Arketipe</title>
+  <meta name="description" content="Jelajahi semua 10 tipe kepribadian Lima Elemen dan lihat bagaimana Yin-Yang membentuk arketipe Kayu, Api, Tanah, Logam, dan Air." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root { --wood:#4a7c59; --fire:#c0392b; --earth:#c89b3c; --metal:#7f8c8d; --water:#1a5276; --bg:#faf8f3; --ink:#1c1c1c; --muted:#6b6b6b; --card:#ffffff; --border:#e8e0d0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--ink); }
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(250,248,243,0.95); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); padding: 0 2rem; display: flex; align-items: center; justify-content: space-between; height: 60px; }
+    .nav-logo { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--ink); text-decoration: none; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.9rem; }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-cta { background: var(--ink); color: #fff; padding: 0.5rem 1.2rem; border-radius: 2px; text-decoration: none; font-size: 0.85rem; }
+
+    .page-hero { padding: 120px 2rem 4rem; max-width: 900px; margin: 0 auto; text-align: center; }
+    .page-hero .label { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin-bottom: 1rem; }
+    .page-hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 900; margin-bottom: 1.5rem; }
+    .page-hero p { color: var(--muted); font-size: 1.05rem; max-width: 580px; margin: 0 auto 2rem; }
+    .hero-badges { display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; }
+    .badge { font-size: 0.8rem; color: var(--muted); }
+
+    .content { max-width: 1100px; margin: 0 auto; padding: 0 2rem 6rem; }
+
+    .element-section { margin-bottom: 4rem; }
+    .el-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem; padding-bottom: 1rem; border-bottom: 2px solid var(--border); }
+    .el-dot { width: 14px; height: 14px; border-radius: 50%; flex-shrink: 0; }
+    .el-header h2 { font-family: 'Playfair Display', serif; font-size: 1.6rem; }
+    .el-header span { color: var(--muted); font-size: 0.9rem; }
+
+    .types-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .type-card { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 2rem; transition: transform 0.2s, box-shadow 0.2s; }
+    .type-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.07); }
+    .type-energy { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; margin-bottom: 0.5rem; }
+    .type-card h3 { font-family: 'Playfair Display', serif; font-size: 1.4rem; margin-bottom: 0.8rem; }
+    .type-card p { font-size: 0.9rem; color: var(--muted); line-height: 1.7; margin-bottom: 1rem; }
+    .type-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .tag { font-size: 0.75rem; border: 1px solid var(--border); border-radius: 2px; padding: 0.2rem 0.6rem; color: var(--muted); }
+
+    .cta-banner { background: var(--ink); color: #fff; padding: 5rem 2rem; text-align: center; }
+    .cta-banner h2 { font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 1rem; }
+    .cta-banner p { opacity: 0.7; margin-bottom: 2rem; }
+    .btn-light { display: inline-block; background: #fff; color: var(--ink); padding: 1rem 2.5rem; border-radius: 2px; text-decoration: none; font-weight: 600; }
+
+    footer { background: var(--ink); color: rgba(255,255,255,0.5); padding: 3rem 2rem; text-align: center; font-size: 0.85rem; }
+    footer a { color: rgba(255,255,255,0.5); text-decoration: none; margin: 0 1rem; }
+
+    @media(max-width:640px) { .types-grid { grid-template-columns: 1fr; } .nav-links { display: none; } }
+  </style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">Lima Elemen</a>
+  <ul class="nav-links">
+    <li><a href="arketipe.html">Arketipe</a></li>
+    <li><a href="lima-elemen.html">Elemen</a></li>
+    <li><a href="yin-yang.html">Yin-Yang</a></li>
+  </ul>
+  <a href="tes.html" class="nav-cta">Mulai Tes</a>
+</nav>
+
+<div class="page-hero">
+  <div class="label">Peta Refleksi Diri</div>
+  <h1>Semua 10 Tipe Kepribadian Lima Elemen</h1>
+  <p>Jelajahi 10 tipe kepribadian Lima Elemen sebagai peta refleksi diri untuk memahami cara kamu berpikir, terhubung, mengambil keputusan, dan tumbuh.</p>
+  <div class="hero-badges">
+    <span class="badge">✦ Refleksi diri, bukan prediksi</span>
+    <span class="badge">✦ Berbasis psikologi</span>
+    <span class="badge">✦ Untuk pertumbuhan pribadi</span>
+  </div>
+</div>
+
+<div class="content">
+
+  <!-- KAYU -->
+  <div class="element-section" id="wood-types">
+    <div class="el-header">
+      <div class="el-dot" style="background:#4a7c59"></div>
+      <h2>Kayu</h2>
+      <span>Pola pertumbuhan</span>
+    </div>
+    <div class="types-grid">
+      <div class="type-card">
+        <div class="type-energy" style="color:#4a7c59">Yang · Keluar</div>
+        <h3>Sang Pelopor</h3>
+        <p>Bayangkan pohon besar yang menjangkau langit — energi itu sering mengalir melaluimu. Kamu cenderung menjadi pemimpin alami, didorong oleh pertumbuhan dan visi masa depan, tangguh, pelindung, dan terus berusaha untuk berkembang.</p>
+        <div class="type-tags"><span class="tag">Visioner</span><span class="tag">Tekad</span><span class="tag">Berorientasi Pertumbuhan</span></div>
+      </div>
+      <div class="type-card">
+        <div class="type-energy" style="color:#4a7c59">Yin · Ke Dalam</div>
+        <h3>Sang Jaringan</h3>
+        <p>Seperti sulur atau bunga, kamu cenderung fleksibel, tangguh, dan tertarik pada keindahan serta koneksi. Kamu sering unggul dalam membangun jaringan dan tumbuh melewati rintangan daripada mendobraknya.</p>
+        <div class="type-tags"><span class="tag">Fleksibel</span><span class="tag">Kreatif</span><span class="tag">Suportif</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- API -->
+  <div class="element-section" id="fire-types">
+    <div class="el-header">
+      <div class="el-dot" style="background:#c0392b"></div>
+      <h2>Api</h2>
+      <span>Pola dampak</span>
+    </div>
+    <div class="types-grid">
+      <div class="type-card">
+        <div class="type-energy" style="color:#c0392b">Yang · Keluar</div>
+        <h3>Sang Pemancar</h3>
+        <p>Bayangkan matahari siang hari — terang, hangat, dan tidak bisa diabaikan. Energi ekspansif itu sering mendefinisikanmu. Antusiasme kamu cenderung menular, dengan kemampuan alami untuk menginspirasi dan memotivasi orang-orang di sekitarmu.</p>
+        <div class="type-tags"><span class="tag">Karismatik</span><span class="tag">Penuh Semangat</span><span class="tag">Ekspresif</span></div>
+      </div>
+      <div class="type-card">
+        <div class="type-energy" style="color:#c0392b">Yin · Ke Dalam</div>
+        <h3>Sang Motivator</h3>
+        <p>Seperti nyala lilin, cahayamu cenderung stabil dan terfokus. Kamu sering memberikan kehangatan dan panduan kepada orang-orang terdekat, menawarkan wawasan mendalam dan inspirasi diam-diam kepada individu.</p>
+        <div class="type-tags"><span class="tag">Penuh Wawasan</span><span class="tag">Hangat</span><span class="tag">Berdedikasi</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TANAH -->
+  <div class="element-section" id="earth-types">
+    <div class="el-header">
+      <div class="el-dot" style="background:#c89b3c"></div>
+      <h2>Tanah</h2>
+      <span>Pola stabilitas</span>
+    </div>
+    <div class="types-grid">
+      <div class="type-card">
+        <div class="type-energy" style="color:#c89b3c">Yang · Keluar</div>
+        <h3>Sang Pelindung</h3>
+        <p>Bayangkan gunung — tidak bisa dipindahkan, andal, dan kokoh. Orang-orang secara alami mengandalkanmu untuk dukungan dan stabilitas. Kamu cenderung membangun fondasi yang bertahan dan melindungi orang-orang yang kamu pedulikan.</p>
+        <div class="type-tags"><span class="tag">Andal</span><span class="tag">Membumi</span><span class="tag">Protektif</span></div>
+      </div>
+      <div class="type-card">
+        <div class="type-energy" style="color:#c89b3c">Yin · Ke Dalam</div>
+        <h3>Sang Pengasuh</h3>
+        <p>Seperti tanah kebun, kamu cenderung memelihara segala sesuatu di sekitarmu. Kamu sering memiliki bakat untuk menyatukan orang-orang, mendorong pertumbuhan, dan menciptakan rasa rumah dan rasa memiliki yang hangat.</p>
+        <div class="type-tags"><span class="tag">Mengasuh</span><span class="tag">Sabar</span><span class="tag">Pembawa Damai</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LOGAM -->
+  <div class="element-section" id="metal-types">
+    <div class="el-header">
+      <div class="el-dot" style="background:#7f8c8d"></div>
+      <h2>Logam</h2>
+      <span>Pola kejernihan</span>
+    </div>
+    <div class="types-grid">
+      <div class="type-card">
+        <div class="type-energy" style="color:#7f8c8d">Yang · Keluar</div>
+        <h3>Sang Pejuang</h3>
+        <p>Bayangkan kapak atau baja yang ditempa — tajam, tepat, dan efektif. Kamu cenderung menghargai keadilan, ketertiban, dan efisiensi, sering memiliki kekuatan untuk memotong kebingungan dan memperjuangkan sebuah tujuan.</p>
+        <div class="type-tags"><span class="tag">Tegas</span><span class="tag">Disiplin</span><span class="tag">Terstruktur</span></div>
+      </div>
+      <div class="type-card">
+        <div class="type-energy" style="color:#7f8c8d">Yin · Ke Dalam</div>
+        <h3>Sang Perfeksionis</h3>
+        <p>Seperti perhiasan halus atau permata, kamu cenderung menghargai keindahan, detail, dan kehalusan. Kamu sering membawa perspektif unik dan standar kualitas tinggi, mencari ketepatan dalam banyak hal yang kamu lakukan.</p>
+        <div class="type-tags"><span class="tag">Halus</span><span class="tag">Berorientasi Detail</span><span class="tag">Kreatif</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AIR -->
+  <div class="element-section" id="water-types">
+    <div class="el-header">
+      <div class="el-dot" style="background:#1a5276"></div>
+      <h2>Air</h2>
+      <span>Pola aliran</span>
+    </div>
+    <div class="types-grid">
+      <div class="type-card">
+        <div class="type-energy" style="color:#1a5276">Yang · Keluar</div>
+        <h3>Sang Ahli Strategi</h3>
+        <p>Bayangkan gelombang lautan — kuat, terus bergerak, dan penuh potensi. Kamu cenderung didorong oleh keinginan untuk menjelajahi hal yang tidak diketahui dan mendorong batas-batas dengan kekuatan strategis.</p>
+        <div class="type-tags"><span class="tag">Dinamis</span><span class="tag">Petualang</span><span class="tag">Kuat</span></div>
+      </div>
+      <div class="type-card">
+        <div class="type-energy" style="color:#1a5276">Yin · Ke Dalam</div>
+        <h3>Sang Mistik</h3>
+        <p>Seperti kabut atau hujan, kamu cenderung halus, mudah beradaptasi, dan meresap. Kamu sering memiliki kebijaksanaan dan intuisi mendalam, memahami arus tersembunyi dari sebuah situasi sebelum orang lain melakukannya.</p>
+        <div class="type-tags"><span class="tag">Bijaksana</span><span class="tag">Intuitif</span><span class="tag">Reflektif</span></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<section class="cta-banner">
+  <h2>Tidak Yakin Arketipe Mana yang Cocok?</h2>
+  <p>Ikuti tes gratis 20 pertanyaan Lima Elemen dan dapatkan hasil dasar untuk refleksi diri.</p>
+  <a href="tes.html" class="btn-light">Ikuti Tes Gratis</a>
+</section>
+
+<footer>
+  <a href="index.html">Lima Elemen</a>
+  <a href="lima-elemen.html">Elemen</a>
+  <a href="yin-yang.html">Yin-Yang</a>
+  <a href="tes.html">Ikuti Tes</a>
+  <br/><br/>
+  © 2026 Lima Elemen Kepribadian. Hak cipta dilindungi.
+</footer>
+</body>
+</html>

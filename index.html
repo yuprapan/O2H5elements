@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Tes Kepribadian Lima Elemen - Kuis Gratis | Elemen Apa Kamu?</title>
+  <meta name="description" content="Elemen apa kamu? Ikuti tes kepribadian Lima Elemen secara gratis. Temukan tipe kepribadianmu hanya dalam 5 menit. Lebih sederhana dari MBTI, berakar dari kearifan kuno." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --wood: #4a7c59;
+      --fire: #c0392b;
+      --earth: #c89b3c;
+      --metal: #7f8c8d;
+      --water: #1a5276;
+      --bg: #faf8f3;
+      --ink: #1c1c1c;
+      --muted: #6b6b6b;
+      --card: #ffffff;
+      --border: #e8e0d0;
+      --accent: #4a7c59;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--ink); line-height: 1.7; }
+
+    /* NAV */
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(250,248,243,0.95); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); padding: 0 2rem; display: flex; align-items: center; justify-content: space-between; height: 60px; }
+    .nav-logo { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--ink); text-decoration: none; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.9rem; font-weight: 500; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-cta { background: var(--ink); color: #fff; padding: 0.5rem 1.2rem; border-radius: 2px; text-decoration: none; font-size: 0.85rem; font-weight: 500; transition: opacity 0.2s; }
+    .nav-cta:hover { opacity: 0.8; }
+
+    /* HERO */
+    .hero { min-height: 100vh; display: flex; align-items: center; padding: 80px 2rem 4rem; position: relative; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 70% 40%, rgba(74,124,89,0.08) 0%, transparent 60%), radial-gradient(ellipse at 20% 80%, rgba(192,57,43,0.06) 0%, transparent 50%); pointer-events: none; }
+    .hero-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .hero-tag { display: inline-block; font-size: 0.75rem; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; color: var(--wood); border: 1px solid var(--wood); padding: 0.3rem 0.8rem; border-radius: 2px; margin-bottom: 1.5rem; }
+    .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 900; line-height: 1.1; margin-bottom: 1.5rem; }
+    .hero h1 span { color: var(--wood); }
+    .hero p { font-size: 1.1rem; color: var(--muted); margin-bottom: 2rem; max-width: 460px; }
+    .hero-badges { display: flex; gap: 1.5rem; margin-bottom: 2.5rem; flex-wrap: wrap; }
+    .badge { font-size: 0.8rem; color: var(--muted); display: flex; align-items: center; gap: 0.4rem; }
+    .badge::before { content: '✓'; color: var(--wood); font-weight: 700; }
+    .btn-primary { display: inline-block; background: var(--ink); color: #fff; padding: 1rem 2.5rem; border-radius: 2px; text-decoration: none; font-weight: 500; font-size: 1rem; transition: transform 0.2s, opacity 0.2s; }
+    .btn-primary:hover { transform: translateY(-2px); opacity: 0.9; }
+
+    .hero-visual { position: relative; }
+    .element-circle-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .el-card { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 1.5rem; transition: transform 0.2s; animation: fadeUp 0.6s both; }
+    .el-card:hover { transform: translateY(-4px); }
+    .el-card:nth-child(1) { animation-delay: 0.1s; }
+    .el-card:nth-child(2) { animation-delay: 0.2s; }
+    .el-card:nth-child(3) { animation-delay: 0.3s; }
+    .el-card:nth-child(4) { animation-delay: 0.4s; }
+    .el-dot { width: 10px; height: 10px; border-radius: 50%; margin-bottom: 0.8rem; }
+    .el-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; margin-bottom: 0.3rem; }
+    .el-card p { font-size: 0.8rem; color: var(--muted); }
+    .el-card-wide { grid-column: 1 / -1; }
+
+    /* ARCHETYPES */
+    .section { padding: 6rem 2rem; max-width: 1100px; margin: 0 auto; }
+    .section-label { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin-bottom: 1rem; }
+    .section h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3vw, 2.8rem); font-weight: 700; margin-bottom: 1rem; }
+    .section > p { color: var(--muted); max-width: 560px; margin-bottom: 3rem; }
+    .archetypes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.5rem; }
+    .archetype-card { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 1.8rem; text-decoration: none; color: var(--ink); transition: transform 0.2s, box-shadow 0.2s; display: block; }
+    .archetype-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.07); }
+    .arch-type { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; margin-bottom: 0.5rem; }
+    .archetype-card h3 { font-family: 'Playfair Display', serif; font-size: 1.2rem; margin-bottom: 0.5rem; }
+    .archetype-card blockquote { font-size: 0.82rem; color: var(--muted); font-style: italic; border-left: 2px solid var(--border); padding-left: 0.8rem; }
+
+    /* COMPARE */
+    .compare-section { background: var(--ink); color: #fff; padding: 6rem 2rem; }
+    .compare-inner { max-width: 1100px; margin: 0 auto; }
+    .compare-inner .section-label { color: rgba(255,255,255,0.5); }
+    .compare-inner h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3vw, 2.8rem); margin-bottom: 3rem; }
+    .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+    .compare-col h3 { font-size: 1rem; font-weight: 600; margin-bottom: 1.5rem; opacity: 0.6; }
+    .compare-col.highlight h3 { opacity: 1; color: var(--earth); }
+    .compare-list { list-style: none; display: flex; flex-direction: column; gap: 0.8rem; }
+    .compare-list li { font-size: 0.9rem; display: flex; gap: 0.6rem; align-items: flex-start; opacity: 0.7; }
+    .compare-col.highlight .compare-list li { opacity: 1; }
+    .compare-list li .icon { flex-shrink: 0; margin-top: 2px; }
+
+    /* STATS */
+    .stats-section { padding: 5rem 2rem; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .stats-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(4,1fr); gap: 2rem; text-align: center; }
+    .stat-num { font-family: 'Playfair Display', serif; font-size: 2.5rem; font-weight: 700; color: var(--ink); }
+    .stat-label { font-size: 0.85rem; color: var(--muted); margin-top: 0.3rem; }
+
+    /* TESTIMONIALS */
+    .testimonials { padding: 6rem 2rem; max-width: 1100px; margin: 0 auto; }
+    .testi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .testi-card { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 2rem; }
+    .testi-card p { font-size: 0.95rem; color: var(--muted); font-style: italic; margin-bottom: 1rem; }
+    .testi-author { font-size: 0.8rem; font-weight: 600; }
+
+    /* HOW IT WORKS */
+    .hiw { padding: 6rem 2rem; background: #f2efe8; }
+    .hiw-inner { max-width: 1100px; margin: 0 auto; }
+    .steps { display: grid; grid-template-columns: repeat(3,1fr); gap: 3rem; margin-top: 3rem; }
+    .step-num { font-family: 'Playfair Display', serif; font-size: 3rem; font-weight: 900; color: var(--border); margin-bottom: 1rem; line-height: 1; }
+    .step h3 { font-family: 'Playfair Display', serif; font-size: 1.1rem; margin-bottom: 0.5rem; }
+    .step p { font-size: 0.9rem; color: var(--muted); }
+
+    /* FAQ */
+    .faq { padding: 6rem 2rem; max-width: 800px; margin: 0 auto; }
+    .faq h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 2rem; }
+    .faq-item { border-bottom: 1px solid var(--border); padding: 1.5rem 0; }
+    .faq-q { font-weight: 600; font-size: 1rem; margin-bottom: 0.8rem; cursor: pointer; }
+    .faq-a { font-size: 0.9rem; color: var(--muted); }
+
+    /* CTA BANNER */
+    .cta-banner { background: var(--wood); color: #fff; padding: 5rem 2rem; text-align: center; }
+    .cta-banner h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3vw, 2.8rem); margin-bottom: 1rem; }
+    .cta-banner p { opacity: 0.85; margin-bottom: 2rem; }
+    .btn-light { display: inline-block; background: #fff; color: var(--wood); padding: 1rem 2.5rem; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 1rem; transition: transform 0.2s; }
+    .btn-light:hover { transform: translateY(-2px); }
+
+    /* FOOTER */
+    footer { background: var(--ink); color: rgba(255,255,255,0.6); padding: 4rem 2rem 2rem; }
+    .footer-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+    .footer-brand p { font-size: 0.85rem; margin-top: 0.5rem; max-width: 240px; }
+    footer h4 { color: #fff; font-size: 0.85rem; font-weight: 600; margin-bottom: 1rem; }
+    footer ul { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+    footer a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.85rem; transition: color 0.2s; }
+    footer a:hover { color: #fff; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.5rem; font-size: 0.8rem; text-align: center; }
+
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+    @media (max-width: 768px) {
+      .hero-inner, .compare-grid, .testi-grid, .steps, .stats-inner, .footer-inner { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">Lima Elemen</a>
+  <ul class="nav-links">
+    <li><a href="arketipe.html">Arketipe</a></li>
+    <li><a href="lima-elemen.html">Elemen</a></li>
+    <li><a href="yin-yang.html">Yin-Yang</a></li>
+  </ul>
+  <a href="tes.html" class="nav-cta">Mulai Tes</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-tag">Tes Kepribadian Gratis</span>
+      <h1>Temukan Tipe Kepribadian <span>Lima Elemen</span> Kamu</h1>
+      <p>Tes kepribadian yang menjelaskan mengapa kamu berpikir, memimpin, dan mencintai dengan cara yang kamu lakukan</p>
+      <div class="hero-badges">
+        <span class="badge">5 menit</span>
+        <span class="badge">Kuis gratis</span>
+        <span class="badge">Tanpa daftar akun</span>
+      </div>
+      <a href="tes.html" class="btn-primary">Ikuti Tes Gratis Sekarang</a>
+    </div>
+    <div class="hero-visual">
+      <div class="element-circle-wrap">
+        <div class="el-card">
+          <div class="el-dot" style="background:#4a7c59"></div>
+          <h3>Kayu</h3>
+          <p>Pertumbuhan & arah</p>
+        </div>
+        <div class="el-card">
+          <div class="el-dot" style="background:#c0392b"></div>
+          <h3>Api</h3>
+          <p>Ekspresi & koneksi</p>
+        </div>
+        <div class="el-card">
+          <div class="el-dot" style="background:#c89b3c"></div>
+          <h3>Tanah</h3>
+          <p>Stabilitas & kepedulian</p>
+        </div>
+        <div class="el-card">
+          <div class="el-dot" style="background:#7f8c8d"></div>
+          <h3>Logam</h3>
+          <p>Kejernihan & ketepatan</p>
+        </div>
+        <div class="el-card el-card-wide">
+          <div class="el-dot" style="background:#1a5276"></div>
+          <h3>Air</h3>
+          <p>Kedalaman & refleksi</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-label">10 Arketipe Kepribadian</div>
+  <h2>Setiap Elemen Membentuk Dua Tipe Unik</h2>
+  <p>Setiap elemen berpasangan dengan energi Yin atau Yang, menciptakan 10 tipe kepribadian yang unik.</p>
+  <div class="archetypes-grid">
+    <a href="arketipe.html" class="archetype-card">
+      <div class="arch-type" style="color:#4a7c59">Yang Kayu</div>
+      <h3>Sang Pelopor</h3>
+      <blockquote>"Selalu berpikir tiga langkah ke depan — kadang lupa menikmati masa kini"</blockquote>
+    </a>
+    <a href="arketipe.html" class="archetype-card">
+      <div class="arch-type" style="color:#c0392b">Yang Api</div>
+      <h3>Sang Pemancar</h3>
+      <blockquote>"Menerangi setiap ruangan, tapi kadang terlalu cepat terbakar"</blockquote>
+    </a>
+    <a href="arketipe.html" class="archetype-card">
+      <div class="arch-type" style="color:#c89b3c">Yin Tanah</div>
+      <h3>Sang Pengasuh</h3>
+      <blockquote>"Sandaran semua orang — tapi siapa yang merawat sang perawat?"</blockquote>
+    </a>
+    <a href="arketipe.html" class="archetype-card">
+      <div class="arch-type" style="color:#1a5276">Yin Air</div>
+      <h3>Sang Mistik</h3>
+      <blockquote>"Melihat apa yang orang lain lewatkan, merasakan apa yang orang lain abaikan"</blockquote>
+    </a>
+  </div>
+  <br/>
+  <a href="arketipe.html" class="btn-primary">Jelajahi Semua 10 Arketipe</a>
+</section>
+
+<section class="compare-section">
+  <div class="compare-inner">
+    <div class="section-label">Mengapa Lima Elemen?</div>
+    <h2>Pendekatan Modern dari Kearifan Kuno</h2>
+    <div class="compare-grid">
+      <div class="compare-col">
+        <h3>Tes Tradisional (MBTI)</h3>
+        <ul class="compare-list">
+          <li><span class="icon">✕</span> 100+ pertanyaan, 20-30 menit</li>
+          <li><span class="icon">✕</span> 16 tipe dengan akronim rumit (INTJ, ESFP…)</li>
+          <li><span class="icon">✕</span> Kategori statis — kamu satu tipe selamanya</li>
+          <li><span class="icon">✕</span> Sulit diingat dan dijelaskan ke orang lain</li>
+        </ul>
+      </div>
+      <div class="compare-col highlight">
+        <h3>Tes Lima Elemen</h3>
+        <ul class="compare-list">
+          <li><span class="icon">✓</span> <strong>20 pertanyaan</strong>, hanya 5 menit</li>
+          <li><span class="icon">✓</span> <strong>10 arketipe alami</strong> yang langsung dipahami</li>
+          <li><span class="icon">✓</span> <strong>Keseimbangan dinamis</strong> — tumbuh & berkembang seiring waktu</li>
+          <li><span class="icon">✓</span> Metafora <strong>berbasis alam</strong> yang mudah diingat semua orang</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats-section">
+  <div class="stats-inner">
+    <div><div class="stat-num">5 mnt</div><div class="stat-label">Penilaian Cepat</div></div>
+    <div><div class="stat-num">20</div><div class="stat-label">Pertanyaan Mendalam</div></div>
+    <div><div class="stat-num">10</div><div class="stat-label">Arketipe Unik</div></div>
+    <div><div class="stat-num">100+</div><div class="stat-label">Negara Dijangkau</div></div>
+  </div>
+</section>
+
+<div class="testimonials">
+  <div class="section-label">Dipercaya Ribuan Orang di Seluruh Dunia</div>
+  <h2 style="font-family:'Playfair Display',serif;font-size:2rem;margin-bottom:2rem">Apa Kata Mereka</h2>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <p>"Saya sudah mengikuti puluhan tes kepribadian, tapi ini yang pertama kali benar-benar terasa menggambarkan cara saya bergerak di dunia."</p>
+      <div class="testi-author">— Tipe Yang Kayu, Amerika Serikat</div>
+    </div>
+    <div class="testi-card">
+      <p>"Cetak biru karier ini membantu saya memahami mengapa saya terus kelelahan di pekerjaan yang salah. Akhirnya, panduan yang masuk akal."</p>
+      <div class="testi-author">— Tipe Yang Api, Inggris</div>
+    </div>
+  </div>
+</div>
+
+<section class="hiw">
+  <div class="hiw-inner">
+    <div class="section-label">Cara Kerja Tes</div>
+    <h2 style="font-family:'Playfair Display',serif;font-size:2rem">Tiga Langkah Mudah</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>Jawab Pertanyaan</h3>
+        <p>Ikuti penilaian 20 pertanyaan intuitif kami berdasarkan skenario kehidupan nyata dan pola perilaku.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>Temukan Elemenmu</h3>
+        <p>Terima profil elemen personal dengan wawasan mendalam tentang keseimbangan energi Yin/Yang kamu.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>Tumbuh & Berkembang</h3>
+        <p>Terapkan wawasan yang dapat ditindaklanjuti untuk mengharmoniskan hubungan, pilihan karier, dan pengembangan diri.</p>
+      </div>
+    </div>
+    <br/><br/>
+    <a href="tes.html" class="btn-primary">Mulai Tes Sekarang</a>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="section-label">FAQ</div>
+  <h2>Pertanyaan yang Sering Diajukan</h2>
+  <div class="faq-item">
+    <div class="faq-q">Apakah ini astrologi?</div>
+    <div class="faq-a">Tidak. Meskipun kerangka Lima Elemen berakar pada filosofi Tiongkok tradisional, tes kepribadian kami adalah alat refleksi diri modern. Kami menganalisis pola perilaku melalui pertanyaan yang dirancang dengan cermat — tidak ada tanggal lahir atau prediksi langit.</div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q">Berapa lama waktu yang dibutuhkan?</div>
+    <div class="faq-a">Hanya 5 menit. Dengan 20 pertanyaan yang dirancang dengan cermat, ini adalah salah satu penilaian kepribadian tercepat yang tersedia — jauh lebih singkat dari MBTI dengan 100+ pertanyaan.</div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q">Apakah ini ilmiah?</div>
+    <div class="faq-a">Kerangka Lima Elemen didasarkan pada ribuan tahun pengamatan tentang sifat manusia. Kami telah mengadaptasinya sebagai alat modern untuk refleksi diri dan pertumbuhan pribadi.</div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q">Apakah hasil saya bisa berubah seiring waktu?</div>
+    <div class="faq-a">Ya. Kerangka ini bersifat dinamis — kamu bisa tumbuh, beradaptasi, dan mengekspresikan elemen yang berbeda dalam konteks yang berbeda. Ini dirancang untuk mendukung refleksi, bukan mengunci kamu dalam sebuah label.</div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <h2>Siap Memulai Perjalanan Penemuan Diri?</h2>
+  <p>Temukan sifat elemental kamu hanya dalam 5 menit</p>
+  <a href="tes.html" class="btn-light">Ikuti Tes Gratis</a>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong style="color:#fff;font-family:'Playfair Display',serif">Lima Elemen</strong>
+      <p>"Memahami alam, memahami dirimu."</p>
+    </div>
+    <div>
+      <h4>Pelajari</h4>
+      <ul>
+        <li><a href="lima-elemen.html">Lima Elemen</a></li>
+        <li><a href="yin-yang.html">Yin &amp; Yang</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Jelajahi</h4>
+      <ul>
+        <li><a href="arketipe.html">Semua Arketipe</a></li>
+        <li><a href="tes.html">Ikuti Tes</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#">Kebijakan Privasi</a></li>
+        <li><a href="#">Syarat &amp; Ketentuan</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Lima Elemen Kepribadian. Hak cipta dilindungi.</div>
+</footer>
+
+</body>
+</html>
